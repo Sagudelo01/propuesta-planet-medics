@@ -5,7 +5,7 @@
   // ===== Configuración =====
   // Número que recibe los mensajes de WhatsApp: 57 + celular, sin "+" ni espacios.
   // Mientras sea propuesta es el de Santiago Agudelo; al aprobarla, cambiarlo por el de la droguería.
-  const WHATSAPP = '573015256172';
+  const WHATSAPP = '573234215427';
   // Marca los mensajes enviados desde la propuesta. Dejarlo en '' al publicar con el número de la droguería.
   const PREFIJO = '[Propuesta Planet Medic’s]\n';
   // Mientras PREFIJO tenga texto, el mensaje de la fórmula advierte que es una prueba y la página lo aclara junto al botón.
