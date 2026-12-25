@@ -1,681 +1,422 @@
 <!doctype html>
-<html lang="es-CO" class="no-js">
+<html lang="es-CO">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Droguería Yarumo · Página de ejemplo</title>
-<meta name="description" content="Página de ejemplo para una droguería de barrio en Pereira: domicilios por WhatsApp, inyectología, toma de presión, horario y ubicación. Negocio ficticio.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#2E6B57">
-<link rel="canonical" href="https://sagudelo01.github.io/muestra-drogueria/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_CO">
-<meta property="og:url" content="https://sagudelo01.github.io/muestra-drogueria/">
-<meta property="og:title" content="Droguería Yarumo · Página de ejemplo">
-<meta property="og:description" content="Muestra de página web para una droguería de barrio: domicilios por WhatsApp, inyectología, toma de presión y horario. Negocio ficticio.">
-<meta property="og:image" content="https://sagudelo01.github.io/muestra-drogueria/vista-previa.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Droguería Yarumo, página de ejemplo hecha por Santiago Agudelo">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Droguerías Planet Medic’s · Salud y Bienestar en Villa Olímpica, Pereira</title>
+<meta name="description" content="Droguería en Villa Olímpica, Pereira, con servicio de inyectología. Arma tu pedido, envía la foto de tu fórmula por WhatsApp y encuentra cómo llegar. Propuesta de diseño.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1F3F">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap">
-<script>document.documentElement.className = 'js';</script>
-<style>
-:root {
-  --bg: #FBF7F0;
-  --paper: #FFFFFF;
-  --ink: #1C2A25;
-  --muted: #56655E;
-  --line: #E8DFD1;
-  --leaf: #2E6B57;
-  --leaf-700: #235344;
-  --leaf-50: #E6F0EA;
-  --clay: #B4552F;
-  --clay-50: #F8E6DA;
-  --sun: #F1C36A;
-  --sun-50: #FCF1D9;
-  --radius: 18px;
-  --shadow: 0 1px 2px rgba(28, 42, 37, .06), 0 12px 28px -16px rgba(28, 42, 37, .28);
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
-}
-*, *::before, *::after { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
-svg { display: block; max-width: 100%; }
-a { color: inherit; }
-p { margin: 0; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; letter-spacing: -.01em; margin: 0; text-wrap: balance; }
-:focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; border-radius: 6px; }
-.wrap { width: min(100% - 2rem, 68rem); margin-inline: auto; }
-.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--clay); margin-bottom: .7rem; }
-
-/* Aviso de ejemplo */
-.aviso { background: var(--ink); color: #F4EEE4; font-size: .84rem; line-height: 1.4; }
-.aviso .wrap { display: flex; gap: .65rem; align-items: center; padding-block: .5rem; }
-.aviso span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.aviso b { flex: none; background: var(--sun); color: var(--ink); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; padding: .22rem .5rem; border-radius: 4px; }
-
-/* Encabezado */
-.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; padding-block: .9rem .5rem; }
-.marca { display: flex; align-items: center; gap: .65rem; text-decoration: none; }
-.marca svg { width: 44px; height: 44px; flex: none; }
-.marca__nombre { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.35rem; line-height: 1; }
-.marca__sub { display: block; font-size: .78rem; color: var(--muted); margin-top: .25rem; }
-.nav { order: 3; flex-basis: calc(100% + 2rem); margin-inline: -1rem; padding: 0 1rem .4rem; display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; }
-.nav::-webkit-scrollbar { display: none; }
-.nav a { flex: none; text-decoration: none; font-size: .9rem; font-weight: 600; padding: .5rem .9rem; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); }
-
-/* Botones */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 48px; padding: .75rem 1.3rem; border-radius: 999px; border: 2px solid transparent; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; transition: background-color .15s, transform .15s; }
-.btn:active { transform: translateY(1px); }
-.btn svg { width: 20px; height: 20px; flex: none; }
-.btn--wa { background: var(--leaf); color: #fff; }
-.btn--wa:hover { background: var(--leaf-700); }
-.btn--linea { border-color: var(--ink); color: var(--ink); background: transparent; }
-.btn--linea:hover { background: var(--paper); }
-.btn--sol { background: var(--sun); color: var(--ink); }
-.btn--sol:hover { background: #ECB34A; }
-.btn--sm { min-height: 42px; padding: .5rem 1rem; font-size: .92rem; }
-
-/* Portada */
-.hero { padding-block: 1.75rem 3.5rem; }
-.hero .wrap { display: grid; gap: 2.25rem; }
-.hero h1 { font-size: clamp(2.2rem, 9vw, 3.7rem); }
-.hero h1 mark { color: inherit; background: linear-gradient(180deg, transparent 60%, rgba(241, 195, 106, .7) 60%, rgba(241, 195, 106, .7) 90%, transparent 90%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.hero__lead { font-size: 1.1rem; color: var(--muted); margin-top: 1rem; max-width: 33rem; }
-.hero__cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.6rem; }
-.hero__cta .btn { flex: 1 1 12rem; }
-.estado { display: flex; gap: .85rem; align-items: flex-start; margin-top: 1.5rem; padding: .9rem 1.1rem; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; max-width: 27rem; }
-.estado__punto { flex: none; width: 12px; height: 12px; margin-top: .4rem; border-radius: 50%; background: var(--muted); box-shadow: 0 0 0 4px rgba(86, 101, 94, .15); }
-.estado.abierto .estado__punto { background: #2FA36B; box-shadow: 0 0 0 4px rgba(47, 163, 107, .2); animation: latido 2.4s ease-in-out infinite; }
-.estado.cerrado .estado__punto { background: var(--clay); box-shadow: 0 0 0 4px rgba(180, 85, 47, .18); }
-.estado strong { display: block; }
-.estado__detalle { display: block; font-size: .93rem; color: var(--muted); }
-@keyframes latido { 50% { box-shadow: 0 0 0 8px rgba(47, 163, 107, 0); } }
-.hero__arte { background: var(--leaf-50); border-radius: 28px; padding: 1.5rem 1rem 0; overflow: hidden; }
-.hero__arte svg { width: 100%; height: auto; margin-inline: auto; max-width: 30rem; }
-
-/* Secciones */
-.sec { padding-block: 3.5rem; }
-.sec--claro { background: var(--paper); }
-.sec__cab { max-width: 40rem; margin-bottom: 1.75rem; }
-.sec h2 { font-size: clamp(1.75rem, 6vw, 2.5rem); }
-.sec__cab p { margin-top: .8rem; color: var(--muted); }
-
-/* Servicios */
-.servicios { display: grid; gap: 1rem; }
-.serv { display: flex; flex-direction: column; gap: .65rem; padding: 1.4rem; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
-.serv__ico { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 14px; background: var(--tono); color: var(--tinta); margin-bottom: .25rem; }
-.serv__ico svg { width: 28px; height: 28px; }
-.serv h3 { font-size: 1.35rem; }
-.serv p { color: var(--muted); }
-.serv__req { align-self: flex-start; font-size: .8rem; font-weight: 700; color: var(--clay); background: var(--clay-50); padding: .2rem .6rem; border-radius: 999px; }
-.serv__link { margin-top: auto; padding-top: .4rem; display: inline-flex; align-items: center; gap: .4rem; font-weight: 700; color: var(--leaf); text-decoration: none; min-height: 44px; }
-.serv__link:hover { text-decoration: underline; text-underline-offset: 3px; }
-
-/* Productos */
-.filtros { display: none; gap: .5rem; overflow-x: auto; scrollbar-width: none; margin: 0 -1rem 1.25rem; padding: 0 1rem .25rem; }
-.filtros::-webkit-scrollbar { display: none; }
-.js .filtros { display: flex; }
-.filtros button { flex: none; min-height: 42px; padding: .5rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; }
-.filtros [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-.prods { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
-.prod { display: flex; flex-direction: column; padding: .75rem; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; transition: border-color .15s, box-shadow .15s; }
-.prod.en-pedido { border-color: var(--leaf); box-shadow: inset 0 0 0 1px var(--leaf); }
-.prod__img { display: grid; place-items: center; aspect-ratio: 5 / 4; border-radius: 12px; color: var(--c); background: #F4F1EA; background: color-mix(in srgb, var(--c) 16%, #fff); }
-.prod__img svg { width: 56%; height: auto; }
-.prod h3 { font-family: var(--sans); font-size: .98rem; font-weight: 700; line-height: 1.3; letter-spacing: 0; margin-top: .75rem; }
-.prod p { font-size: .85rem; line-height: 1.45; color: var(--muted); margin-top: .25rem; }
-.accion { display: none; margin-top: auto; padding-top: .8rem; }
-.js .accion { display: block; }
-.add { width: 100%; min-height: 44px; border: 1.5px solid var(--leaf); border-radius: 10px; background: transparent; color: var(--leaf); font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer; }
-.add:hover { background: var(--leaf-50); }
-.paso { display: none; align-items: center; justify-content: space-between; min-height: 44px; border-radius: 10px; background: var(--leaf); color: #fff; }
-.paso button { width: 46px; height: 44px; border: 0; background: transparent; color: #fff; font: inherit; font-size: 1.35rem; font-weight: 700; line-height: 1; cursor: pointer; border-radius: 10px; }
-.paso button:hover { background: var(--leaf-700); }
-.paso output { font-weight: 700; font-variant-numeric: tabular-nums; }
-.prod.en-pedido .add { display: none; }
-.prod.en-pedido .paso { display: flex; }
-.nota { display: flex; gap: .75rem; align-items: flex-start; margin-top: 1.5rem; padding: 1rem 1.1rem; border-radius: 14px; background: var(--sun-50); border: 1px solid #EFDCAD; font-size: .95rem; }
-.nota svg { flex: none; width: 22px; height: 22px; margin-top: .1rem; color: #8A6417; }
-
-/* Horario */
-.horario { display: grid; gap: 1rem; align-items: start; }
-.letrero { position: relative; margin: 2.75rem auto 0; width: 100%; max-width: 27rem; padding: 2.4rem 1.25rem 1.25rem; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); }
-.letrero::before, .letrero::after { content: ""; position: absolute; top: .8rem; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .25); }
-.letrero::before { left: calc(50% - 45px); }
-.letrero::after { left: calc(50% + 35px); }
-.letrero__cuerda { position: absolute; top: -38px; left: calc(50% - 50px); width: 100px; height: 56px; z-index: 1; }
-.letrero h3 { text-align: center; font-size: 1.35rem; }
-.dias { list-style: none; margin: 1rem 0 0; padding: 0; }
-.dias li { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem .6rem; border-bottom: 1px dashed var(--line); font-size: .97rem; }
-.dias li:last-child { border-bottom: 0; }
-.dias li span:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.dias li.hoy { background: var(--leaf-50); border-radius: 10px; border-bottom-color: transparent; font-weight: 700; }
-.dias li.hoy span:first-child::after { content: "Hoy"; margin-left: .45rem; padding: .1rem .45rem; border-radius: 999px; background: var(--leaf); color: #fff; font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; vertical-align: .1em; }
-
-/* Ubicación */
-.ubic { display: grid; gap: 1.75rem; align-items: center; }
-.ubic address { font-style: normal; font-size: 1.15rem; font-weight: 600; line-height: 1.45; }
-.ubic__ref { color: var(--muted); margin-top: .35rem; }
-.etiqueta { display: inline-block; margin-top: .75rem; font-size: .78rem; font-weight: 700; color: #6B5212; background: var(--sun-50); border: 1px solid #EFDCAD; padding: .15rem .55rem; border-radius: 999px; }
-.ubic .hero__cta { margin-top: 1.25rem; }
-.mapa { border-radius: 20px; overflow: hidden; border: 1px solid var(--line); }
-.mapa svg { width: 100%; height: auto; }
-.pulso { transform-origin: center; transform-box: fill-box; animation: pulso 2.4s ease-out infinite; }
-@keyframes pulso { from { transform: scale(.6); opacity: .5; } to { transform: scale(1.6); opacity: 0; } }
-
-/* Cierre */
-.cierre { position: relative; overflow: hidden; display: grid; gap: 1.25rem; padding: 2.25rem 1.5rem; border-radius: 28px; background: var(--leaf); color: #fff; }
-.cierre h2 { color: #fff; }
-.cierre p { color: #DCEBE2; max-width: 30rem; }
-.cierre .btn { justify-self: start; }
-.cierre__hoja { position: absolute; right: -40px; bottom: -50px; width: 220px; height: 220px; color: #fff; opacity: .09; pointer-events: none; }
-
-/* Pie */
-.pie { margin-top: 3.5rem; padding: 2.5rem 0 7rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
-.pie .wrap { display: grid; gap: .9rem; }
-.pie strong { color: var(--ink); }
-
-/* WhatsApp flotante y barra de pedido */
-.fab { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 20; display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.15rem; border-radius: 999px; background: var(--leaf); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 12px 26px -10px rgba(31, 77, 62, .7); transition: opacity .2s, transform .2s, visibility .2s; }
-.fab svg { width: 24px; height: 24px; }
-@media (max-width: 51.99rem) {
-  .js body:not(.mostrar-fab) .fab { opacity: 0; transform: translateY(12px); pointer-events: none; visibility: hidden; }
-}
-.con-pedido .fab { opacity: 0; transform: translateY(12px); pointer-events: none; visibility: hidden; }
-.pedido { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: .75rem 1rem calc(.75rem + env(safe-area-inset-bottom)); background: var(--ink); color: #fff; box-shadow: 0 -10px 30px -14px rgba(0, 0, 0, .45); transform: translateY(110%); visibility: hidden; transition: transform .25s ease, visibility .25s; }
-.pedido.visible { transform: none; visibility: visible; }
-.pedido__in { width: min(100%, 68rem); margin-inline: auto; display: flex; align-items: center; gap: .75rem; }
-.pedido__txt { flex: 1; min-width: 0; line-height: 1.3; }
-.pedido__txt strong { display: block; }
-.pedido__txt small { color: #C3CEC8; font-size: .8rem; }
-.vaciar { padding: 0; border: 0; background: none; color: #C3CEC8; font: inherit; font-size: .8rem; text-decoration: underline; cursor: pointer; }
-.pedido .btn { flex: none; }
-.con-pedido { padding-bottom: 4.5rem; }
-
-@media (min-width: 40rem) {
-  .prods { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-  .aviso { font-size: .9rem; }
-}
-@media (min-width: 52rem) {
-  .top .wrap { flex-wrap: nowrap; padding-block: 1.1rem; }
-  .nav { order: 0; flex-basis: auto; margin: 0 auto 0 1.5rem; padding: 0; gap: .25rem; overflow: visible; }
-  .nav a { background: none; border-color: transparent; }
-  .nav a:hover { background: var(--paper); border-color: var(--line); }
-  .hero { padding-block: 3rem 5rem; }
-  .hero .wrap { grid-template-columns: 1.05fr .95fr; align-items: center; gap: 3.5rem; }
-  .hero__cta .btn { flex: 0 0 auto; }
-  .sec { padding-block: 5.5rem; }
-  .servicios { grid-template-columns: repeat(3, 1fr); }
-  .horario, .ubic { grid-template-columns: 1fr 1fr; gap: 3.5rem; }
-  .letrero { margin-top: 2.5rem; }
-  .cierre { grid-template-columns: 1fr auto; align-items: center; padding: 3rem; }
-  .cierre .btn { justify-self: end; }
-  .filtros { margin-inline: 0; padding-inline: 0; }
-}
-@media (min-width: 64rem) {
-  .prods { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&text=Salud%20y%20Bienestar&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+<script>
+  document.documentElement.classList.add('js');
+  if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    document.documentElement.classList.add('con-animacion');
+    setTimeout(function () { document.documentElement.classList.add('lista'); }, 3000);
+  }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+<script src="js/app.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
-  <symbol id="hoja" viewBox="0 0 44 44"><g fill="currentColor"><ellipse cx="22" cy="13.5" rx="3.6" ry="8" transform="rotate(-72 22 23)"/><ellipse cx="22" cy="13.5" rx="3.6" ry="8" transform="rotate(-36 22 23)"/><ellipse cx="22" cy="13.5" rx="3.6" ry="8"/><ellipse cx="22" cy="13.5" rx="3.6" ry="8" transform="rotate(36 22 23)"/><ellipse cx="22" cy="13.5" rx="3.6" ry="8" transform="rotate(72 22 23)"/></g><path d="M22 23v13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  <symbol id="i-tubo" viewBox="0 0 64 64"><rect x="17" y="5" width="30" height="6" rx="2" fill="currentColor" opacity=".7"/><path d="M18 11h28l-5 37H23z" fill="currentColor"/><rect x="24" y="48" width="16" height="10" rx="2.5" fill="#1C2A25" opacity=".8"/><rect x="24" y="20" width="16" height="15" rx="3" fill="#fff" opacity=".9"/></symbol>
-  <symbol id="i-frasco" viewBox="0 0 64 64"><g fill="#1C2A25" opacity=".8"><rect x="23" y="6" width="20" height="5" rx="2"/><rect x="29" y="10" width="6" height="8"/><rect x="25" y="17" width="14" height="6" rx="1.5"/></g><rect x="18" y="22" width="28" height="36" rx="7" fill="currentColor"/><rect x="23" y="32" width="18" height="16" rx="3" fill="#fff" opacity=".9"/></symbol>
-  <symbol id="i-barra" viewBox="0 0 64 64"><rect x="22" y="8" width="20" height="14" rx="5" fill="#1C2A25" opacity=".8"/><rect x="20" y="20" width="24" height="38" rx="6" fill="currentColor"/><rect x="24" y="30" width="16" height="16" rx="3" fill="#fff" opacity=".9"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-camara" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-buscar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+  <symbol id="i-bolsa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></g></symbol>
+  <symbol id="i-compartir" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></g></symbol>
+  <symbol id="i-estrella" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-menos" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M5 12h14"/></symbol>
+  <symbol id="i-cerrar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-repetir" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></g></symbol>
+  <symbol id="i-jeringa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h13l-1.2 11.1a1 1 0 0 1-1 .9H9.2a1 1 0 0 1-1-.9z"/><path d="M10.5 8V7a3 3 0 0 1 6 0v1"/><path d="M2 11h3M3 15h3"/></g></symbol>
+  <symbol id="i-mas-circulo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></g></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+  <!-- Curitas en cruz, como en el aviso de la droguería -->
+  <symbol id="curita" viewBox="0 0 100 100"><path d="M33 22a17 17 0 0 1 34 0v11h11a17 17 0 0 1 0 34H67v11a17 17 0 0 1-34 0V67H22a17 17 0 0 1 0-34h11z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="M38 36v28M62 36v28" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><circle cx="44" cy="43" r="2.6"/><circle cx="56" cy="43" r="2.6"/><circle cx="50" cy="50" r="2.6"/><circle cx="44" cy="57" r="2.6"/><circle cx="56" cy="57" r="2.6"/></g></symbol>
+  <!-- Silueta simplificada de Suramérica -->
+  <symbol id="sudamerica" viewBox="0 0 400 600"><path d="M38 38 54 23 60 17 85 5 87 17 100 9 125 21 166 20 178 39 207 61 241 65 257 78 266 113 282 124 315 135 361 145 388 161 391 183 384 197 361 226 357 244 354 269 346 290 332 313 296 322 278 338 278 353 264 377 249 393 225 417 214 417 196 414 210 429 203 444 164 452 141 470 154 483 120 512 134 523 119 542 108 562 113 569 139 589 122 600 62 565 66 487 73 459 74 433 86 400 89 374 96 318 97 274 79 261 48 232 41 217 25 184 6 154 17 139 9 132 19 104 27 97 41 79 37 65 34 50Z" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+  <!-- Productos -->
+  <symbol id="i-tubo" viewBox="0 0 64 64"><rect x="17" y="5" width="30" height="6" rx="2" fill="currentColor" opacity=".7"/><path d="M18 11h28l-5 37H23z" fill="currentColor"/><rect x="24" y="48" width="16" height="10" rx="2.5" fill="#0E2140" opacity=".8"/><rect x="24" y="20" width="16" height="15" rx="3" fill="#fff" opacity=".9"/></symbol>
+  <symbol id="i-frasco" viewBox="0 0 64 64"><g fill="#0E2140" opacity=".8"><rect x="23" y="6" width="20" height="5" rx="2"/><rect x="29" y="10" width="6" height="8"/><rect x="25" y="17" width="14" height="6" rx="1.5"/></g><rect x="18" y="22" width="28" height="36" rx="7" fill="currentColor"/><rect x="23" y="32" width="18" height="16" rx="3" fill="#fff" opacity=".9"/></symbol>
+  <symbol id="i-barra" viewBox="0 0 64 64"><rect x="22" y="8" width="20" height="14" rx="5" fill="#0E2140" opacity=".8"/><rect x="20" y="20" width="24" height="38" rx="6" fill="currentColor"/><rect x="24" y="30" width="16" height="16" rx="3" fill="#fff" opacity=".9"/></symbol>
   <symbol id="i-caja" viewBox="0 0 64 64"><rect x="12" y="12" width="40" height="44" rx="5" fill="currentColor"/><path d="M12 22h40" stroke="#fff" stroke-width="2" opacity=".45"/><rect x="19" y="30" width="26" height="16" rx="8" fill="#fff" opacity=".9"/></symbol>
   <symbol id="i-panal" viewBox="0 0 64 64"><path d="M8 16h48v10c0 14-10.7 24-24 24S8 40 8 26z" fill="currentColor"/><rect x="8" y="16" width="12" height="7" rx="2" fill="#fff" opacity=".9"/><rect x="44" y="16" width="12" height="7" rx="2" fill="#fff" opacity=".9"/><path d="M22 32c3 4 6.5 6 10 6s7-2 10-6" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"/></symbol>
   <symbol id="i-paquete" viewBox="0 0 64 64"><rect x="6" y="18" width="52" height="34" rx="12" fill="currentColor"/><rect x="18" y="26" width="28" height="12" rx="6" fill="#fff" opacity=".9"/><path d="M14 46h36" stroke="#fff" stroke-width="2" opacity=".4" stroke-linecap="round"/></symbol>
   <symbol id="i-cepillo" viewBox="0 0 64 64"><rect x="28" y="24" width="8" height="34" rx="4" fill="currentColor"/><rect x="27" y="6" width="10" height="21" rx="4" fill="currentColor"/><rect x="37" y="8" width="8" height="15" rx="1.5" fill="#fff"/><path d="M37 11.5h8M37 15.5h8M37 19.5h8" stroke="currentColor" stroke-width="1.2" opacity=".5"/></symbol>
-  <symbol id="i-botella" viewBox="0 0 64 64"><rect x="25" y="5" width="14" height="9" rx="2.5" fill="#1C2A25" opacity=".8"/><path d="M26 14h12v5c5 2 8 6 8 11v24a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V30c0-5 3-9 8-11z" fill="currentColor"/><rect x="23" y="32" width="18" height="16" rx="3" fill="#fff" opacity=".9"/></symbol>
+  <symbol id="i-curita" viewBox="0 0 64 64"><g transform="rotate(-35 32 32)"><rect x="4" y="21" width="56" height="22" rx="11" fill="currentColor"/><rect x="23" y="23" width="18" height="18" rx="3" fill="#fff" opacity=".9"/><g fill="currentColor" opacity=".6"><circle cx="28" cy="28" r="1.4"/><circle cx="36" cy="28" r="1.4"/><circle cx="32" cy="32" r="1.4"/><circle cx="28" cy="36" r="1.4"/><circle cx="36" cy="36" r="1.4"/></g></g></symbol>
+  <symbol id="i-termometro" viewBox="0 0 64 64"><rect x="24" y="6" width="16" height="38" rx="8" fill="currentColor"/><path d="M32 44v12" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><rect x="27" y="13" width="10" height="14" rx="2" fill="#fff" opacity=".9"/><circle cx="32" cy="35" r="2.5" fill="#fff" opacity=".9"/></symbol>
 </svg>
 
 <div class="aviso" role="note">
-  <div class="wrap"><b>Ejemplo</b><span>Página de muestra · negocio ficticio</span></div>
+  <div class="contenedor aviso__in"><b>Propuesta de diseño</b><span>Datos por confirmar con el dueño</span></div>
 </div>
 
-<header class="top">
-  <div class="wrap">
-    <a class="marca" href="#inicio">
-      <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#2E6B57"/><use href="#hoja" color="#FBF7F0"/><circle cx="22" cy="23" r="2.6" fill="#F1C36A"/></svg>
-      <span><span class="marca__nombre">Yarumo</span><span class="marca__sub">Droguería de barrio</span></span>
+<header class="cabecera" id="cabecera">
+  <div class="contenedor cabecera__in">
+    <a class="marca" href="#inicio" aria-label="Droguerías Planet Medic’s, inicio">
+      <!-- Espacio para el logo original: reemplaza img/logo.svg (cuadrado, fondo transparente) -->
+      <img class="marca__logo" src="img/logo.svg" width="48" height="48" alt="">
+      <span class="marca__txt"><span class="marca__sup">Droguerías</span><span class="marca__nombre">Planet Medic’s</span></span>
     </a>
     <nav class="nav" aria-label="Secciones">
       <a href="#servicios">Servicios</a>
       <a href="#productos">Productos</a>
-      <a href="#horario">Horario</a>
-      <a href="#ubicacion">Ubicación</a>
+      <a href="#formula">Fórmula</a>
+      <a href="#visitanos">Visítanos</a>
+      <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="btn btn--wa btn--sm" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20Droguer%C3%ADa%20Yarumo.%20Quiero%20hacer%20un%20pedido." data-wa="general"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir</a>
+    <div class="cabecera__acciones">
+      <a class="btn-icono" href="tel:+573043471427" aria-label="Llamar al 304 347 1427"><svg aria-hidden="true"><use href="#i-tel"/></svg></a>
+      <button class="btn-pedido" id="abrir-pedido" type="button" aria-haspopup="dialog" aria-controls="carrito">
+        <svg aria-hidden="true"><use href="#i-bolsa"/></svg><span class="btn-pedido__txt">Mi pedido</span><span class="contador" id="contador" data-vacio>0</span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="inicio">
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow">Droguería de barrio · Pereira</p>
-        <h1>Cuidarte queda <mark>a la vuelta de la esquina</mark>.</h1>
-        <p class="hero__lead">Pide por WhatsApp y te lo llevamos a la casa, o pasa por tu inyección o tu toma de presión. Te atendemos como vecinos.</p>
+<main id="contenido">
+  <section class="hero" id="inicio" aria-labelledby="t-hero">
+    <svg class="hero__mapa" viewBox="0 0 400 600" aria-hidden="true">
+      <use href="#sudamerica"/>
+      <circle class="hero__pereira-onda" cx="52" cy="71" r="9"/>
+      <circle class="hero__pereira" cx="52" cy="71" r="4.5"/>
+    </svg>
+    <div class="hero__curitas" aria-hidden="true">
+      <svg class="curita-deco" style="--x:4%;--y:14%;--s:clamp(48px,6vw,110px);--r:-14deg"><use href="#curita"/></svg>
+      <svg class="curita-deco" style="--x:44%;--y:6%;--s:clamp(28px,3vw,56px);--r:18deg"><use href="#curita"/></svg>
+      <svg class="curita-deco" style="--x:52%;--y:78%;--s:clamp(40px,4.4vw,84px);--r:8deg"><use href="#curita"/></svg>
+      <svg class="curita-deco" style="--x:92%;--y:8%;--s:clamp(32px,3.4vw,64px);--r:-22deg"><use href="#curita"/></svg>
+      <svg class="curita-deco" style="--x:86%;--y:86%;--s:clamp(44px,5vw,96px);--r:28deg"><use href="#curita"/></svg>
+    </div>
+
+    <div class="contenedor rejilla hero__rejilla">
+      <div class="hero__texto">
+        <p class="hero__sup">Droguerías</p>
+        <h1 class="hero__titulo" id="t-hero"><span class="linea">Planet</span> <span class="linea">Medic’s</span></h1>
+        <p class="hero__script">Salud y Bienestar</p>
+        <p class="hero__lead">Tu droguería en Villa Olímpica, Pereira. Arma tu pedido, envía la foto de tu fórmula por WhatsApp o pasa por tu inyección.</p>
         <div class="hero__cta">
-          <a class="btn btn--wa" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20Droguer%C3%ADa%20Yarumo.%20Quiero%20hacer%20un%20pedido." data-wa="general"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a>
-          <a class="btn btn--linea" href="#horario">Ver horario</a>
+          <a class="btn btn--sol" href="https://wa.me/" data-wa="general"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a>
+          <a class="btn btn--contorno" href="#productos">Ver productos<svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
         </div>
-        <div class="estado" id="estado" aria-live="polite">
+      </div>
+
+      <div class="hero__panel panel">
+        <div class="estado" data-estado>
           <span class="estado__punto" aria-hidden="true"></span>
-          <span>
-            <strong id="estado-titulo">Horario de atención</strong>
-            <span class="estado__detalle" id="estado-detalle">Lunes a sábado de 7:00 a. m. a 9:00 p. m. Domingos y festivos de 8:00 a. m. a 1:00 p. m.</span>
-          </span>
+          <span class="estado__txt"><strong class="estado__titulo">Horario</strong> <span class="estado__detalle">Lunes a sábado de 8:00 a. m. a 8:00 p. m.</span></span>
+        </div>
+        <form class="buscador-rapido" id="buscador-rapido" role="search">
+          <label class="panel__titulo" for="q-rapido">¿Qué necesitas hoy?</label>
+          <div class="campo">
+            <svg aria-hidden="true"><use href="#i-buscar"/></svg>
+            <input id="q-rapido" type="search" placeholder="Ej.: protector solar, pañales" autocomplete="off" enterkeyhint="search">
+            <button class="btn btn--azul btn--compacto" type="submit">Buscar</button>
+          </div>
+        </form>
+        <div class="panel__acciones">
+          <a class="accion" href="https://wa.me/" data-wa="formula" data-tilt><span class="accion__ico"><svg aria-hidden="true"><use href="#i-camara"/></svg></span><span><b>Enviar foto de la fórmula</b><small>Por WhatsApp</small></span></a>
+          <a class="accion" href="tel:+573043471427" data-tilt><span class="accion__ico"><svg aria-hidden="true"><use href="#i-tel"/></svg></span><span><b>Llamar</b><small>304 347 1427</small></span></a>
+          <a class="accion" href="#servicios" data-tilt><span class="accion__ico"><svg aria-hidden="true"><use href="#i-jeringa"/></svg></span><span><b>Inyectología</b><small>Con fórmula médica</small></span></a>
+          <a class="accion" href="https://www.google.com/maps/search/?api=1&amp;query=Drogueria%20Planet%20Medics&amp;query_place_id=ChIJHejr58d9OI4RP02Y4Z8GMfY" target="_blank" rel="noopener" data-tilt><span class="accion__ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Cómo llegar</b><small>Calle 83 #18-68</small></span></a>
         </div>
       </div>
-
-      <div class="hero__arte">
-        <svg viewBox="0 0 360 280" role="img" aria-labelledby="t-fachada">
-          <title id="t-fachada">Ilustración de la fachada de la droguería, con toldo, vitrinas y la cruz verde</title>
-          <circle cx="292" cy="40" r="34" fill="#F1C36A" opacity=".55"/>
-          <rect x="40" y="58" width="280" height="196" fill="#F6EBDA"/>
-          <rect x="30" y="46" width="300" height="16" rx="4" fill="#E2CDAF"/>
-          <rect x="74" y="72" width="212" height="38" rx="8" fill="#2E6B57"/>
-          <text x="180" y="97" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="18" fill="#FBF7F0">Droguería Yarumo</text>
-          <g>
-            <rect x="52" y="118" width="32" height="22" fill="#B4552F"/><path d="M52 140a16 16 0 0 0 32 0z" fill="#B4552F"/>
-            <rect x="84" y="118" width="32" height="22" fill="#FFFBF4"/><path d="M84 140a16 16 0 0 0 32 0z" fill="#FFFBF4"/>
-            <rect x="116" y="118" width="32" height="22" fill="#B4552F"/><path d="M116 140a16 16 0 0 0 32 0z" fill="#B4552F"/>
-            <rect x="148" y="118" width="32" height="22" fill="#FFFBF4"/><path d="M148 140a16 16 0 0 0 32 0z" fill="#FFFBF4"/>
-            <rect x="180" y="118" width="32" height="22" fill="#B4552F"/><path d="M180 140a16 16 0 0 0 32 0z" fill="#B4552F"/>
-            <rect x="212" y="118" width="32" height="22" fill="#FFFBF4"/><path d="M212 140a16 16 0 0 0 32 0z" fill="#FFFBF4"/>
-            <rect x="244" y="118" width="32" height="22" fill="#B4552F"/><path d="M244 140a16 16 0 0 0 32 0z" fill="#B4552F"/>
-            <rect x="276" y="118" width="32" height="22" fill="#FFFBF4"/><path d="M276 140a16 16 0 0 0 32 0z" fill="#FFFBF4"/>
-            <path d="M48 118h264" stroke="#8F4325" stroke-width="4" stroke-linecap="round"/>
-          </g>
-          <g id="vitrina">
-            <rect x="58" y="168" width="84" height="62" rx="4" fill="#DDEBE3" stroke="#E2CDAF" stroke-width="4"/>
-            <path d="M62 190h76M62 210h76" stroke="#C3D6CB" stroke-width="2"/>
-            <rect x="68" y="176" width="8" height="14" rx="2" fill="#B4552F"/>
-            <rect x="80" y="180" width="10" height="10" rx="2" fill="#F1C36A"/>
-            <rect x="94" y="174" width="7" height="16" rx="2" fill="#2E6B57"/>
-            <rect x="105" y="178" width="12" height="12" rx="3" fill="#fff"/>
-            <rect x="121" y="175" width="8" height="15" rx="2" fill="#5E9CC2"/>
-            <rect x="66" y="198" width="12" height="12" rx="3" fill="#fff"/>
-            <rect x="82" y="195" width="8" height="15" rx="2" fill="#D07F96"/>
-            <rect x="94" y="199" width="14" height="11" rx="2" fill="#2E6B57"/>
-            <rect x="112" y="196" width="8" height="14" rx="2" fill="#F1C36A"/>
-            <rect x="124" y="200" width="10" height="10" rx="2" fill="#B4552F"/>
-            <rect x="68" y="214" width="20" height="12" rx="2" fill="#7FB3D9"/>
-            <rect x="94" y="216" width="16" height="10" rx="2" fill="#fff"/>
-            <rect x="116" y="213" width="18" height="13" rx="2" fill="#6DB59D"/>
-          </g>
-          <use href="#vitrina" transform="translate(360 0) scale(-1 1)"/>
-          <rect x="154" y="160" width="52" height="94" rx="6" fill="#235344"/>
-          <rect x="161" y="168" width="38" height="50" rx="4" fill="#CFE3D8"/>
-          <rect x="166" y="176" width="28" height="11" rx="2" fill="#F1C36A"/>
-          <text x="180" y="184.2" text-anchor="middle" font-family="system-ui, sans-serif" font-size="6.6" font-weight="700" letter-spacing=".4" fill="#1C2A25">ABIERTO</text>
-          <circle cx="198" cy="230" r="2.5" fill="#F1C36A"/>
-          <rect x="0" y="254" width="360" height="26" fill="#E9DCC6"/>
-          <path d="M0 254h360" stroke="#D9C7AA" stroke-width="2"/>
-          <rect x="146" y="250" width="68" height="6" rx="2" fill="#D9C7AA"/>
-          <path d="M320 84h18" stroke="#8A7A62" stroke-width="3" stroke-linecap="round"/>
-          <path d="M338 84v4" stroke="#8A7A62" stroke-width="2"/>
-          <circle cx="338" cy="104" r="15" fill="#2E6B57"/>
-          <path d="M338 96v16M330 104h16" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
-          <path d="M11 232h24l-3 22H14z" fill="#B4552F"/>
-          <path d="M23 232v-26" stroke="#2E6B57" stroke-width="2.5" stroke-linecap="round"/>
-          <use href="#hoja" x="5" y="184" width="36" height="36" color="#2E6B57"/>
-        </svg>
-      </div>
     </div>
   </section>
 
-  <section class="sec" id="servicios" aria-labelledby="t-servicios">
-    <div class="wrap">
-      <div class="sec__cab">
-        <p class="eyebrow">Servicios</p>
-        <h2 id="t-servicios">Te atendemos en la droguería o en tu casa</h2>
+  <section class="seccion" id="servicios" aria-labelledby="t-servicios">
+    <div class="contenedor rejilla">
+      <div class="seccion__cab" data-aparece>
+        <p class="cejilla"><svg aria-hidden="true"><use href="#curita"/></svg>Servicios</p>
+        <h2 id="t-servicios">Te atendemos en el barrio</h2>
       </div>
-      <div class="servicios">
-        <article class="serv" style="--tono: var(--leaf-50); --tinta: var(--leaf)">
-          <div class="serv__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h13l-1.2 11.1a1 1 0 0 1-1 .9H9.2a1 1 0 0 1-1-.9z"/><path d="M10.5 8V7a3 3 0 0 1 6 0v1"/><path d="M2 11h3M3 15h3"/></svg></div>
-          <h3>Domicilios en el barrio</h3>
-          <p>Escríbenos qué necesitas y te confirmamos disponibilidad, valor del domicilio y tiempo de entrega antes de enviarlo.</p>
-          <a class="serv__link" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20quiero%20pedir%20un%20domicilio.%20%C2%BFMe%20confirman%20si%20tienen%20lo%20que%20necesito%3F" data-wa="domicilio">Pedir un domicilio <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="serv" style="--tono: var(--clay-50); --tinta: var(--clay)">
-          <div class="serv__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></svg></div>
-          <h3>Inyectología</h3>
-          <p class="serv__req">Requiere fórmula médica</p>
-          <p>Aplicación de inyecciones en un espacio privado y limpio. Trae tu fórmula médica vigente.</p>
-          <a class="serv__link" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20servicio%20de%20inyectolog%C3%ADa.%20Tengo%20la%20f%C3%B3rmula%20m%C3%A9dica." data-wa="inyectologia">Preguntar por inyectología <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="serv" style="--tono: var(--sun-50); --tinta: #8A6417">
-          <div class="serv__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A4.6 4.6 0 0 1 12 6.6a4.6 4.6 0 0 1 7.5 6"/><path d="M3.5 12h4l1.5-3 3 6 1.5-3h7"/></svg></div>
-          <h3>Toma de presión</h3>
-          <p>Pasa dentro del horario y te tomamos la presión arterial. Te anotamos el resultado para que lo lleves a tu control médico; no reemplaza la consulta.</p>
-          <a class="serv__link" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20%C2%BFen%20qu%C3%A9%20horario%20puedo%20pasar%20para%20la%20toma%20de%20presi%C3%B3n%3F" data-wa="presion">Preguntar por la toma de presión <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
+      <p class="seccion__intro" data-aparece>Servicios del punto de Villa Olímpica. Pregunta lo que necesites por WhatsApp o por teléfono antes de venir.</p>
+
+      <article class="servicio" data-aparece data-tilt>
+        <span class="servicio__ico"><svg aria-hidden="true"><use href="#i-jeringa"/></svg></span>
+        <h3>Inyectología</h3>
+        <p>Aplicación de inyecciones con fórmula médica vigente.</p>
+        <span class="chip">Horario del servicio [Por confirmar]</span>
+        <a class="enlace" href="https://wa.me/" data-wa="inyectologia">Preguntar <svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="servicio" data-aparece data-tilt>
+        <span class="servicio__ico"><svg aria-hidden="true"><use href="#i-chat"/></svg></span>
+        <h3>Pedidos por WhatsApp</h3>
+        <p>Arma tu lista en esta página o envía la foto de tu fórmula. Te confirmamos disponibilidad y precio.</p>
+        <a class="enlace" href="https://wa.me/" data-wa="general">Escribir <svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="servicio" data-aparece data-tilt>
+        <span class="servicio__ico"><svg aria-hidden="true"><use href="#i-moto"/></svg></span>
+        <h3>Domicilios</h3>
+        <p>Zonas, horario y valor del domicilio.</p>
+        <span class="chip chip--pendiente">[Por confirmar]</span>
+        <a class="enlace" href="https://wa.me/" data-wa="domicilio">Preguntar <svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
+      <article class="servicio" data-aparece data-tilt>
+        <span class="servicio__ico"><svg aria-hidden="true"><use href="#i-mas-circulo"/></svg></span>
+        <h3>Otros servicios</h3>
+        <p>Espacio para los demás servicios que ofrezca la droguería.</p>
+        <span class="chip chip--pendiente">[Por confirmar]</span>
+        <a class="enlace" href="https://wa.me/" data-wa="servicios">Preguntar <svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+      </article>
     </div>
   </section>
 
-  <section class="sec sec--claro" id="productos" aria-labelledby="t-productos">
-    <div class="wrap">
-      <div class="sec__cab">
-        <p class="eyebrow">Cuidado personal</p>
-        <h2 id="t-productos">Lo de todos los días, sin salir de casa</h2>
-        <p>Manejamos varias marcas y presentaciones. Arma tu pedido aquí y te confirmamos precios y disponibilidad por WhatsApp.</p>
+  <section class="seccion seccion--suave" id="productos" aria-labelledby="t-productos">
+    <div class="contenedor rejilla">
+      <div class="seccion__cab" data-aparece>
+        <p class="cejilla"><svg aria-hidden="true"><use href="#curita"/></svg>Productos</p>
+        <h2 id="t-productos">Busca y arma tu pedido</h2>
+      </div>
+      <div class="herramientas" data-aparece>
+        <div class="campo campo--grande">
+          <svg aria-hidden="true"><use href="#i-buscar"/></svg>
+          <label class="sr" for="q">Buscar productos</label>
+          <input id="q" type="search" placeholder="Buscar productos" autocomplete="off" enterkeyhint="search">
+        </div>
+        <div class="chips" role="group" aria-label="Categorías">
+          <button type="button" data-cat="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-cat="piel" aria-pressed="false">Piel</button>
+          <button type="button" data-cat="higiene" aria-pressed="false">Higiene</button>
+          <button type="button" data-cat="bebe" aria-pressed="false">Bebé</button>
+          <button type="button" data-cat="boca" aria-pressed="false">Salud oral</button>
+          <button type="button" data-cat="botiquin" aria-pressed="false">Botiquín</button>
+        </div>
+        <button class="btn btn--linea btn--compacto" type="button" data-repetir hidden><svg aria-hidden="true"><use href="#i-repetir"/></svg>Repetir mi último pedido</button>
       </div>
 
-      <div class="filtros" role="group" aria-label="Filtrar productos">
-        <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
-        <button type="button" data-filtro="piel" aria-pressed="false">Piel y sol</button>
-        <button type="button" data-filtro="higiene" aria-pressed="false">Higiene</button>
-        <button type="button" data-filtro="bebe" aria-pressed="false">Bebé</button>
-        <button type="button" data-filtro="boca" aria-pressed="false">Salud oral</button>
-      </div>
-
-      <ul class="prods" id="lista-productos">
-        <li class="prod" data-cat="piel">
-          <div class="prod__img" style="--c:#E0913A"><svg aria-hidden="true"><use href="#i-tubo"/></svg></div>
-          <h3>Protector solar</h3><p>Para cara y cuerpo, de uso diario.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+      <ul class="productos" id="productos-lista">
+        <li class="producto" data-cat="piel" data-claves="bloqueador sol fps protector" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#E9963A"><svg aria-hidden="true"><use href="#i-tubo"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Protector solar</h3><p>Para cara y cuerpo.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="piel">
-          <div class="prod__img" style="--c:#6FA58C"><svg aria-hidden="true"><use href="#i-frasco"/></svg></div>
-          <h3>Crema humectante</h3><p>Hidratación para piel seca o sensible.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="piel" data-claves="hidratante crema piel seca locion" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#4C9BE0"><svg aria-hidden="true"><use href="#i-frasco"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Crema humectante</h3><p>Para piel seca o sensible.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="piel">
-          <div class="prod__img" style="--c:#C8664A"><svg aria-hidden="true"><use href="#i-barra"/></svg></div>
-          <h3>Bálsamo labial</h3><p>Protege los labios del sol y del frío.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="higiene" data-claves="alcohol gel manos desinfectante" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#2F6FD0"><svg aria-hidden="true"><use href="#i-frasco"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Gel antibacterial</h3><p>Para llevar en el bolso.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="higiene">
-          <div class="prod__img" style="--c:#5E9CC2"><svg aria-hidden="true"><use href="#i-frasco"/></svg></div>
-          <h3>Gel antibacterial</h3><p>Para llevar en el bolso o la maleta.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
-        </li>
-        <li class="prod" data-cat="higiene">
-          <div class="prod__img" style="--c:#7486B5"><svg aria-hidden="true"><use href="#i-barra"/></svg></div>
+        <li class="producto" data-cat="higiene" data-claves="antitranspirante roll on spray" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#6C7FD1"><svg aria-hidden="true"><use href="#i-barra"/></svg><span class="producto__cant" hidden></span></div>
           <h3>Desodorante</h3><p>En barra, spray o roll-on.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="higiene">
-          <div class="prod__img" style="--c:#D07F96"><svg aria-hidden="true"><use href="#i-caja"/></svg></div>
-          <h3>Toallas higiénicas</h3><p>Varios tamaños y protectores diarios.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="higiene" data-claves="toallas protectores diarios femenino" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#E0738A"><svg aria-hidden="true"><use href="#i-caja"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Toallas higiénicas</h3><p>Varios tamaños.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="bebe">
-          <div class="prod__img" style="--c:#6FA8D6"><svg aria-hidden="true"><use href="#i-panal"/></svg></div>
-          <h3>Pañales</h3><p>Por etapas, según el peso del bebé.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="bebe" data-claves="panales bebe etapa" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#5FA8E8"><svg aria-hidden="true"><use href="#i-panal"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Pañales</h3><p>Por etapas, según el peso.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="bebe">
-          <div class="prod__img" style="--c:#5FAE94"><svg aria-hidden="true"><use href="#i-paquete"/></svg></div>
-          <h3>Pañitos húmedos</h3><p>Para la pañalera y el día a día.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="bebe" data-claves="panitos toallitas humedas bebe" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#3FAE9A"><svg aria-hidden="true"><use href="#i-paquete"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Pañitos húmedos</h3><p>Para la pañalera.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="bebe">
-          <div class="prod__img" style="--c:#E5A36F"><svg aria-hidden="true"><use href="#i-frasco"/></svg></div>
-          <h3>Jabón para bebé</h3><p>Suave, para el baño de los más pequeños.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="bebe" data-claves="jabon shampoo bano bebe" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#F0A868"><svg aria-hidden="true"><use href="#i-frasco"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Jabón para bebé</h3><p>Suave, para el baño.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="boca">
-          <div class="prod__img" style="--c:#4E9E96"><svg aria-hidden="true"><use href="#i-tubo"/></svg></div>
-          <h3>Crema dental</h3><p>Para adultos y para niños.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="boca" data-claves="pasta dental dientes crema" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#2D9C93"><svg aria-hidden="true"><use href="#i-tubo"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Crema dental</h3><p>Para adultos y niños.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="boca">
-          <div class="prod__img" style="--c:#5E9CC2"><svg aria-hidden="true"><use href="#i-cepillo"/></svg></div>
-          <h3>Cepillo dental</h3><p>Cerdas suaves, medias y para niños.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="boca" data-claves="cepillo dientes" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#4C9BE0"><svg aria-hidden="true"><use href="#i-cepillo"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Cepillo dental</h3><p>Cerdas suaves y medias.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
-        <li class="prod" data-cat="boca">
-          <div class="prod__img" style="--c:#3F8D80"><svg aria-hidden="true"><use href="#i-botella"/></svg></div>
-          <h3>Enjuague bucal</h3><p>Complemento de la limpieza diaria.</p>
-          <div class="accion"><button type="button" class="add" data-accion="mas">Agregar</button><div class="paso"><button type="button" data-accion="menos">−</button><output>0</output><button type="button" data-accion="mas">+</button></div></div>
+        <li class="producto" data-cat="botiquin" data-claves="curas banditas apositos herida botiquin" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#E9963A"><svg aria-hidden="true"><use href="#i-curita"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Curitas</h3><p>Para el botiquín de la casa.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
+        </li>
+        <li class="producto" data-cat="botiquin" data-claves="termometro fiebre temperatura digital botiquin" data-aparece data-tilt>
+          <div class="producto__img" style="--c:#24519A"><svg aria-hidden="true"><use href="#i-termometro"/></svg><span class="producto__cant" hidden></span></div>
+          <h3>Termómetro digital</h3><p>Para tomar la temperatura.</p>
+          <button class="btn-agregar" type="button">Agregar<svg aria-hidden="true"><use href="#i-mas"/></svg></button>
         </li>
       </ul>
 
-      <p class="nota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.01"/></svg><span>Los medicamentos de venta con fórmula médica se entregan únicamente al presentar la fórmula vigente.</span></p>
+      <div class="vacio" id="vacio" hidden>
+        <p class="vacio__titulo">No encontramos «<span id="vacio-q"></span>» en esta lista.</p>
+        <p>Puede que sí lo tengamos. Pregúntanos y te confirmamos.</p>
+        <a class="btn btn--azul" id="vacio-wa" href="https://wa.me/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Preguntar por WhatsApp</a>
+      </div>
+      <p class="sr" id="resultado" aria-live="polite"></p>
+      <p class="nota"><b>[Por confirmar]</b> Productos de ejemplo: el catálogo, las marcas y la disponibilidad se confirman con la droguería. Los medicamentos de venta con fórmula médica se entregan únicamente al presentar la fórmula vigente.</p>
     </div>
   </section>
 
-  <section class="sec" id="horario" aria-labelledby="t-horario">
-    <div class="wrap horario">
-      <div class="sec__cab">
-        <p class="eyebrow">Horario</p>
-        <h2 id="t-horario">Abrimos todos los días</h2>
-        <p>Los festivos atendemos con horario de domingo. Los pedidos a domicilio se reciben dentro del mismo horario.</p>
-      </div>
-      <div class="letrero">
-        <svg class="letrero__cuerda" viewBox="0 0 100 56" aria-hidden="true"><path d="M10 56 50 6l40 50" fill="none" stroke="#8A7A62" stroke-width="2"/><circle cx="50" cy="6" r="4.5" fill="#8A7A62"/></svg>
-        <h3>Horario de atención</h3>
-        <ul class="dias">
-          <li data-dia="1"><span>Lunes</span><span>7:00 a. m. – 9:00 p. m.</span></li>
-          <li data-dia="2"><span>Martes</span><span>7:00 a. m. – 9:00 p. m.</span></li>
-          <li data-dia="3"><span>Miércoles</span><span>7:00 a. m. – 9:00 p. m.</span></li>
-          <li data-dia="4"><span>Jueves</span><span>7:00 a. m. – 9:00 p. m.</span></li>
-          <li data-dia="5"><span>Viernes</span><span>7:00 a. m. – 9:00 p. m.</span></li>
-          <li data-dia="6"><span>Sábado</span><span>7:00 a. m. – 9:00 p. m.</span></li>
-          <li data-dia="0"><span>Domingo</span><span>8:00 a. m. – 1:00 p. m.</span></li>
-          <li data-dia="festivo"><span>Festivos</span><span>8:00 a. m. – 1:00 p. m.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="ubicacion" aria-labelledby="t-ubicacion">
-    <div class="wrap ubic">
-      <div>
-        <p class="eyebrow">Ubicación</p>
-        <h2 id="t-ubicacion">Estamos en el barrio</h2>
-        <address style="margin-top:1rem">Calle 00 # 00-00, barrio de ejemplo<br>Pereira, Risaralda</address>
-        <p class="ubic__ref">Diagonal al parque del barrio.</p>
-        <span class="etiqueta">Dirección de ejemplo</span>
-        <div class="hero__cta">
-          <a class="btn btn--linea" href="https://www.google.com/maps/search/?api=1&amp;query=Pereira%2C%20Risaralda" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  <section class="seccion seccion--marino" id="formula" aria-labelledby="t-formula">
+    <svg class="seccion__mapa" viewBox="0 0 400 600" aria-hidden="true"><use href="#sudamerica"/></svg>
+    <div class="contenedor rejilla">
+      <div class="formula__texto">
+        <p class="cejilla" data-aparece><svg aria-hidden="true"><use href="#curita"/></svg>Fórmula médica</p>
+        <h2 id="t-formula" data-aparece>¿Tienes una fórmula? Envíanos la foto</h2>
+        <ol class="pasos">
+          <li data-aparece><span>1</span>Toma una foto clara de la fórmula completa.</li>
+          <li data-aparece><span>2</span>Toca el botón: WhatsApp se abre con el mensaje listo y adjuntas la foto.</li>
+          <li data-aparece><span>3</span>Te confirmamos disponibilidad y precio de lo formulado.</li>
+        </ol>
+        <div class="formula__cta" data-aparece>
+          <a class="btn btn--sol" href="https://wa.me/" data-wa="formula"><svg aria-hidden="true"><use href="#i-camara"/></svg>Enviar foto de la fórmula por WhatsApp</a>
         </div>
       </div>
-      <div class="mapa">
-        <svg viewBox="0 0 360 220" role="img" aria-labelledby="t-mapa">
-          <title id="t-mapa">Mapa ilustrado: la droguería está junto al parque del barrio</title>
-          <rect width="360" height="220" fill="#FFFDF9"/>
-          <g fill="#EEE4D4">
-            <rect x="-6" y="-6" width="76" height="66" rx="6"/><rect x="90" y="-6" width="80" height="66" rx="6"/><rect x="190" y="-6" width="80" height="66" rx="6"/><rect x="290" y="-6" width="76" height="66" rx="6"/>
-            <rect x="-6" y="80" width="76" height="60" rx="6"/><rect x="90" y="80" width="80" height="60" rx="6"/><rect x="290" y="80" width="76" height="60" rx="6"/>
-            <rect x="-6" y="160" width="76" height="66" rx="6"/><rect x="90" y="160" width="80" height="66" rx="6"/><rect x="190" y="160" width="80" height="66" rx="6"/><rect x="290" y="160" width="76" height="66" rx="6"/>
-          </g>
-          <rect x="190" y="80" width="80" height="60" rx="6" fill="#D3E6D8"/>
-          <g fill="#9DC4A9"><circle cx="206" cy="96" r="7"/><circle cx="254" cy="94" r="8"/><circle cx="210" cy="126" r="6"/><circle cx="252" cy="124" r="7"/></g>
-          <text x="230" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2E6B57">Parque</text>
-          <text x="8" y="74" font-family="system-ui, sans-serif" font-size="9" fill="#8A7A62">Calle 00</text>
-          <text x="84" y="214" font-family="system-ui, sans-serif" font-size="9" fill="#8A7A62" transform="rotate(-90 84 214)">Carrera 00</text>
-          <circle class="pulso" cx="155" cy="95" r="22" fill="#B4552F" opacity=".35"/>
-          <rect x="140" y="80" width="30" height="30" rx="4" fill="#2E6B57"/>
-          <path d="M155 88v14M148 95h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-        </svg>
+      <div class="chat" aria-hidden="true" data-aparece>
+        <div class="chat__cab"><img src="img/logo.svg" width="36" height="36" alt=""><span><b>Droguerías Planet Medic’s</b><small>WhatsApp</small></span></div>
+        <div class="chat__cuerpo">
+          <div class="burbuja burbuja--foto"><span class="burbuja__foto"><svg><use href="#i-camara"/></svg><span>formula.jpg</span></span></div>
+          <div class="burbuja">Hola, quiero consultar la disponibilidad de los medicamentos de mi fórmula.</div>
+          <div class="escribiendo"><i></i><i></i><i></i></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <div class="wrap">
-    <section class="cierre" aria-labelledby="t-cierre">
-      <svg class="cierre__hoja" aria-hidden="true"><use href="#hoja"/></svg>
-      <div>
-        <h2 id="t-cierre">¿Te hace falta algo?</h2>
-        <p style="margin-top:.6rem">Escríbenos por WhatsApp y te ayudamos. Respondemos dentro del horario de atención.</p>
+  <section class="seccion" id="visitanos" aria-labelledby="t-visitanos">
+    <div class="contenedor rejilla">
+      <div class="visita__info">
+        <p class="cejilla" data-aparece><svg aria-hidden="true"><use href="#curita"/></svg>Visítanos</p>
+        <h2 id="t-visitanos" data-aparece>Estamos en Villa Olímpica</h2>
+        <address data-aparece>Calle 83 #18-68<br>Villa Olímpica, Pereira</address>
+        <div class="estado estado--claro" data-estado data-aparece>
+          <span class="estado__punto" aria-hidden="true"></span>
+          <span class="estado__txt"><strong class="estado__titulo">Horario</strong> <span class="estado__detalle">Lunes a sábado de 8:00 a. m. a 8:00 p. m.</span></span>
+        </div>
+        <ul class="horario" data-aparece>
+          <li data-fila="semana"><span>Lunes a sábado</span><span>8:00 a. m. – 8:00 p. m.</span></li>
+          <li data-fila="domingo"><span>Domingo</span><span>Cerrado</span></li>
+          <li data-fila="festivo"><span>Festivos</span><span class="pendiente">[Por confirmar]</span></li>
+        </ul>
+        <div class="botones" data-aparece>
+          <a class="btn btn--azul" href="https://www.google.com/maps/search/?api=1&amp;query=Drogueria%20Planet%20Medics&amp;query_place_id=ChIJHejr58d9OI4RP02Y4Z8GMfY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
+          <a class="btn btn--linea" href="tel:+573043471427"><svg aria-hidden="true"><use href="#i-tel"/></svg>304 347 1427</a>
+        </div>
+        <p class="nota nota--simple" data-aparece>Dirección, horario y teléfono tomados de Google Maps, por confirmar con el dueño.</p>
       </div>
-      <a class="btn btn--sol" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20Droguer%C3%ADa%20Yarumo.%20Quiero%20hacer%20un%20pedido." data-wa="general"><svg aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
-    </section>
-  </div>
+      <div class="visita__mapa" data-aparece>
+        <iframe title="Mapa de la ubicación de Droguerías Planet Medic’s en Villa Olímpica, Pereira" src="https://maps.google.com/maps?q=4.8054028,-75.7480327&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--suave" id="resenas" aria-label="Reseñas y compartir">
+    <div class="contenedor rejilla">
+      <div class="banda" data-aparece data-tilt>
+        <span class="banda__ico"><svg aria-hidden="true"><use href="#i-estrella"/></svg></span>
+        <div>
+          <h2>¿Ya nos visitaste?</h2>
+          <p>Lee lo que dicen otros clientes en Google o deja tu reseña.</p>
+          <div class="botones">
+            <a class="btn btn--azul" href="https://search.google.com/local/reviews?placeid=ChIJHejr58d9OI4RP02Y4Z8GMfY" target="_blank" rel="noopener">Ver reseñas en Google</a>
+            <a class="btn btn--linea" href="https://search.google.com/local/writereview?placeid=ChIJHejr58d9OI4RP02Y4Z8GMfY" target="_blank" rel="noopener">Dejar una reseña</a>
+          </div>
+        </div>
+      </div>
+      <div class="banda" data-aparece data-tilt>
+        <span class="banda__ico"><svg aria-hidden="true"><use href="#i-compartir"/></svg></span>
+        <div>
+          <h2>Compártenos</h2>
+          <p>Envía esta página a un vecino, a tu familia o a quien la necesite.</p>
+          <div class="botones">
+            <button class="btn btn--azul" type="button" data-compartir><svg aria-hidden="true"><use href="#i-compartir"/></svg>Compartir</button>
+            <a class="btn btn--linea" href="tel:+573043471427"><svg aria-hidden="true"><use href="#i-tel"/></svg>Llamar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas" aria-labelledby="t-preguntas">
+    <div class="contenedor rejilla">
+      <div class="faq__cab">
+        <p class="cejilla" data-aparece><svg aria-hidden="true"><use href="#curita"/></svg>Preguntas frecuentes</p>
+        <h2 id="t-preguntas" data-aparece>Resolvemos tus dudas</h2>
+        <p data-aparece>¿No encuentras tu respuesta? Escríbenos y te ayudamos.</p>
+        <a class="btn btn--azul" href="https://wa.me/" data-wa="pregunta" data-aparece><svg aria-hidden="true"><use href="#i-wa"/></svg>Hacer una pregunta</a>
+      </div>
+      <div class="faq">
+        <details data-aparece><summary>¿Cuál es el horario?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq__resp"><p>Lunes a sábado de 8:00 a. m. a 8:00 p. m. Los domingos está cerrado. Festivos: <span class="pendiente">[Por confirmar]</span>.</p></div></details>
+        <details data-aparece><summary>¿Dónde queda la droguería?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq__resp"><p>En la Calle 83 #18-68, Villa Olímpica, Pereira. En la sección <a href="#visitanos">Visítanos</a> está el mapa y el botón «Cómo llegar».</p></div></details>
+        <details data-aparece><summary>¿Cómo envío la foto de mi fórmula?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq__resp"><p>Toca «Enviar foto de la fórmula por WhatsApp». Se abre el chat con el mensaje listo; adjunta la foto con el clip o la cámara y envíala. Te confirmamos disponibilidad y precio.</p></div></details>
+        <details data-aparece><summary>¿Aplican inyecciones?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq__resp"><p>Sí, hay servicio de inyectología. Trae tu fórmula médica vigente. Horario del servicio: <span class="pendiente">[Por confirmar]</span>.</p></div></details>
+        <details data-aparece><summary>¿Hacen domicilios?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq__resp"><p><span class="pendiente">[Por confirmar]</span> Zonas, horario y valor del domicilio.</p></div></details>
+        <details data-aparece><summary>¿Qué medios de pago reciben?<svg aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="faq__resp"><p><span class="pendiente">[Por confirmar]</span></p></div></details>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="pie">
-  <div class="wrap">
-    <p><strong>Esta es una página de ejemplo.</strong> Droguería Yarumo no existe: el nombre, la dirección y el horario son ficticios y sirven para mostrar cómo puede verse la página web de una droguería de barrio. Los botones de WhatsApp llevan al número de Santiago Agudelo, autor de la página.</p>
-    <p>Diseño y desarrollo: Santiago Agudelo, desarrollador web en Pereira.</p>
+  <svg class="seccion__mapa" viewBox="0 0 400 600" aria-hidden="true"><use href="#sudamerica"/></svg>
+  <div class="contenedor rejilla">
+    <div class="pie__marca">
+      <img src="img/logo.svg" width="64" height="64" alt="">
+      <p class="pie__nombre"><span>Droguerías</span> Planet Medic’s</p>
+      <p class="pie__script">Salud y Bienestar</p>
+    </div>
+    <div class="pie__col">
+      <h2>Contacto</h2>
+      <p>Calle 83 #18-68<br>Villa Olímpica, Pereira</p>
+      <p><a href="tel:+573043471427">304 347 1427</a></p>
+      <p><a href="https://wa.me/" data-wa="general">Escribir por WhatsApp</a></p>
+    </div>
+    <div class="pie__col">
+      <h2>Horario</h2>
+      <p>Lunes a sábado<br>8:00 a. m. – 8:00 p. m.</p>
+      <p>Domingo: cerrado<br>Festivos: [Por confirmar]</p>
+    </div>
+    <p class="pie__legal">Propuesta de diseño elaborada por Santiago Agudelo, desarrollador web en Pereira. Los datos están por confirmar con el dueño.</p>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/573015256172?text=%5BMensaje%20de%20prueba%20%C2%B7%20p%C3%A1gina%20de%20ejemplo%5D%0AHola%2C%20Droguer%C3%ADa%20Yarumo.%20Quiero%20hacer%20un%20pedido." data-wa="general" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir</a>
+<a class="fab" href="https://wa.me/" data-wa="general" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
 
-<div class="pedido" id="pedido">
-  <div class="pedido__in">
-    <div class="pedido__txt">
-      <strong id="pedido-cuenta" aria-live="polite">0 productos</strong>
-      <small>Precios por WhatsApp · <button type="button" class="vaciar" id="pedido-vaciar">Vaciar</button></small>
-    </div>
-    <a class="btn btn--sol" id="pedido-enviar" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pedido</a>
+<div class="carrito-fondo" id="carrito-fondo" hidden></div>
+<aside class="carrito" id="carrito" role="dialog" aria-modal="true" aria-labelledby="carrito-titulo" hidden>
+  <div class="carrito__cab">
+    <h2 id="carrito-titulo">Mi pedido</h2>
+    <button class="btn-icono btn-icono--claro" type="button" id="cerrar-pedido" aria-label="Cerrar pedido"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
   </div>
-</div>
+  <ul class="carrito__lista" id="carrito-lista"></ul>
+  <div class="carrito__vacio" id="carrito-vacio">
+    <p>Tu pedido está vacío.</p>
+    <button class="btn btn--linea btn--compacto" type="button" data-repetir hidden><svg aria-hidden="true"><use href="#i-repetir"/></svg>Repetir mi último pedido</button>
+    <a class="btn btn--azul btn--compacto" href="#productos" data-cerrar-pedido>Ver productos</a>
+  </div>
+  <div class="carrito__pie" id="carrito-pie">
+    <p>Te confirmamos precio y disponibilidad por WhatsApp.</p>
+    <a class="btn btn--sol btn--ancho" id="enviar-pedido" href="https://wa.me/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pedido por WhatsApp</a>
+    <button class="vaciar" type="button" id="vaciar-pedido">Vaciar pedido</button>
+  </div>
+</aside>
 
-<script>
-(() => {
-  // Datos del negocio
-  const NUMERO = '573015256172'; // WhatsApp con indicativo y sin "+". En esta muestra: número de Santiago Agudelo.
-  const NEGOCIO = 'Droguería Yarumo';
-  const PRUEBA = '[Mensaje de prueba · página de ejemplo]\n'; // Quitar al usar con un negocio real
-  const HORARIO = { semana: [7 * 60, 21 * 60], domingo: [8 * 60, 13 * 60] }; // minutos; los festivos usan el de domingo
-  const MENSAJES = {
-    general: `Hola, ${NEGOCIO}. Quiero hacer un pedido.`,
-    domicilio: 'Hola, quiero pedir un domicilio. ¿Me confirman si tienen lo que necesito?',
-    inyectologia: 'Hola, quiero información sobre el servicio de inyectología. Tengo la fórmula médica.',
-    presion: 'Hola, ¿en qué horario puedo pasar para la toma de presión?',
-  };
-
-  const wa = (texto) => `https://wa.me/${NUMERO}?text=${encodeURIComponent(PRUEBA + texto)}`;
-  document.querySelectorAll('[data-wa]').forEach((a) => {
-    a.href = wa(MENSAJES[a.dataset.wa] || MENSAJES.general);
-    a.target = '_blank';
-    a.rel = 'noopener';
-  });
-
-  // Abierto o cerrado, con hora de Colombia (UTC−5) y festivos por Ley Emiliani
-  const DIA = 864e5;
-  const pascua = (y) => {
-    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4;
-    const f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30;
-    const i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
-    const n = h + l - 7 * m + 114;
-    return Date.UTC(y, Math.floor(n / 31) - 1, (n % 31) + 1);
-  };
-  const festivos = (y) => {
-    const fecha = (mes, dia) => Date.UTC(y, mes - 1, dia);
-    const lunes = (t) => t + ((8 - new Date(t).getUTCDay()) % 7) * DIA;
-    const p = pascua(y);
-    return new Set([
-      fecha(1, 1), fecha(5, 1), fecha(7, 20), fecha(8, 7), fecha(12, 8), fecha(12, 25),
-      ...[[1, 6], [3, 19], [6, 29], [8, 15], [10, 12], [11, 1], [11, 11]].map(([m, d]) => lunes(fecha(m, d))),
-      p - 3 * DIA, p - 2 * DIA, p + 43 * DIA, p + 64 * DIA, p + 71 * DIA,
-    ]);
-  };
-  const turno = (t) => {
-    const dia = new Date(t).getUTCDay();
-    const festivo = festivos(new Date(t).getUTCFullYear()).has(t);
-    return { dia, festivo, horas: festivo || dia === 0 ? HORARIO.domingo : HORARIO.semana };
-  };
-  const aLas = (min) => {
-    const h = Math.floor(min / 60) % 12 || 12;
-    return `${h === 1 ? 'a la' : 'a las'} ${h}:${String(min % 60).padStart(2, '0')} ${min < 720 ? 'a. m.' : 'p. m.'}`;
-  };
-
-  const estado = document.getElementById('estado');
-  const pintarEstado = () => {
-    const ahora = new Date(Date.now() - 5 * 36e5);
-    const hoy = Date.UTC(ahora.getUTCFullYear(), ahora.getUTCMonth(), ahora.getUTCDate());
-    const minuto = ahora.getUTCHours() * 60 + ahora.getUTCMinutes();
-    const t = turno(hoy);
-    const [abre, cierra] = t.horas;
-    const abierto = minuto >= abre && minuto < cierra;
-    let detalle = abierto ? `Cierra hoy ${aLas(cierra)}`
-      : minuto < abre ? `Abre hoy ${aLas(abre)}`
-      : `Abre mañana ${aLas(turno(hoy + DIA).horas[0])}`;
-    if (t.festivo) detalle = `Hoy es festivo. ${detalle}`;
-    estado.classList.toggle('abierto', abierto);
-    estado.classList.toggle('cerrado', !abierto);
-    document.getElementById('estado-titulo').textContent = abierto ? 'Abierto ahora' : 'Cerrado en este momento';
-    document.getElementById('estado-detalle').textContent = detalle;
-    document.querySelectorAll('.dias li').forEach((li) => {
-      li.classList.toggle('hoy', li.dataset.dia === (t.festivo ? 'festivo' : String(t.dia)));
-    });
-  };
-  pintarEstado();
-  setInterval(pintarEstado, 60e3);
-
-  // En celular, el botón flotante aparece cuando el botón principal de la portada sale de la pantalla
-  new IntersectionObserver(([e]) => {
-    document.body.classList.toggle('mostrar-fab', !e.isIntersecting && e.boundingClientRect.top < 0);
-  }).observe(document.querySelector('.hero__cta'));
-
-  // Pedido por WhatsApp
-  const lista = document.getElementById('lista-productos');
-  const productos = [...lista.querySelectorAll('.prod')];
-  const pedido = new Map();
-  const barra = document.getElementById('pedido');
-  const enviar = document.getElementById('pedido-enviar');
-  const cuenta = document.getElementById('pedido-cuenta');
-
-  productos.forEach((li) => {
-    const nombre = li.querySelector('h3').textContent;
-    li.dataset.nombre = nombre;
-    li.querySelector('.add').setAttribute('aria-label', `Agregar ${nombre} al pedido`);
-    li.querySelector('.paso [data-accion="menos"]').setAttribute('aria-label', `Uno menos: ${nombre}`);
-    li.querySelector('.paso [data-accion="mas"]').setAttribute('aria-label', `Uno más: ${nombre}`);
-  });
-
-  const pintar = (li) => {
-    const q = pedido.get(li.dataset.nombre) || 0;
-    li.classList.toggle('en-pedido', q > 0);
-    li.querySelector('output').textContent = q;
-  };
-  const actualizar = () => {
-    const total = [...pedido.values()].reduce((a, b) => a + b, 0);
-    document.body.classList.toggle('con-pedido', total > 0);
-    barra.classList.toggle('visible', total > 0);
-    cuenta.textContent = `${total} ${total === 1 ? 'producto' : 'productos'}`;
-    const lineas = [...pedido].map(([n, q]) => `• ${n}: ${q}`).join('\n');
-    enviar.href = wa(`Hola, ${NEGOCIO}. Quiero hacer este pedido a domicilio:\n${lineas}\n\n¿Me confirman precio y disponibilidad?\nMi dirección es: `);
-  };
-
-  lista.addEventListener('click', (e) => {
-    const b = e.target.closest('button[data-accion]');
-    if (!b) return;
-    const li = b.closest('.prod');
-    const q = (pedido.get(li.dataset.nombre) || 0) + (b.dataset.accion === 'menos' ? -1 : 1);
-    if (q > 0) pedido.set(li.dataset.nombre, q); else pedido.delete(li.dataset.nombre);
-    pintar(li);
-    if (b.classList.contains('add')) li.querySelector('.paso [data-accion="mas"]').focus();
-    else if (q === 0) li.querySelector('.add').focus();
-    actualizar();
-  });
-  document.getElementById('pedido-vaciar').addEventListener('click', () => {
-    pedido.clear();
-    productos.forEach(pintar);
-    actualizar();
-  });
-
-  const filtros = document.querySelector('.filtros');
-  filtros.addEventListener('click', (e) => {
-    const b = e.target.closest('button');
-    if (!b) return;
-    filtros.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    productos.forEach((li) => { li.hidden = b.dataset.filtro !== 'todos' && li.dataset.cat !== b.dataset.filtro; });
-  });
-})();
-</script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
