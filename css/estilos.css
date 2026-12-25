@@ -124,6 +124,7 @@ p { margin: 0; }
 .con-animacion:not(.lista) .hero__curitas { visibility: hidden; }
 
 .panel { display: grid; gap: clamp(1rem, 1.4vw, 1.5rem); padding: clamp(1.1rem, 2vw, 2.5rem); border-radius: calc(var(--radio) + 6px); background: #fff; color: var(--tinta); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .65); }
+.hero__panel { grid-template-columns: minmax(0, 1fr); }
 .panel__titulo { display: block; font-family: var(--titulo); font-weight: 700; font-size: clamp(1.6rem, 1.15rem + 1.1vw, 2.5rem); line-height: 1.05; margin-bottom: .7rem; }
 .panel__acciones { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
 .accion { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; padding: .9rem; border-radius: 16px; border: 1px solid transparent; background: var(--azul-50); color: var(--tinta); text-decoration: none; transition: border-color .2s; }
