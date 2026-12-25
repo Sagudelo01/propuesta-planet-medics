@@ -227,6 +227,9 @@ p { margin: 0; }
 .pasos li { display: flex; align-items: flex-start; gap: 1rem; font-size: 1.08em; color: rgba(234, 242, 255, .92); }
 .pasos span { flex: none; width: 2.2em; height: 2.2em; display: grid; place-items: center; border-radius: 50%; background: var(--sol); color: var(--marino-900); font-family: var(--titulo); font-weight: 800; font-size: 1.05em; }
 .formula__cta .btn { white-space: normal; }
+.aviso-prueba { max-width: 48ch; margin-top: 1rem; padding: .8rem 1rem; border: 1px solid rgba(255, 193, 94, .55); border-radius: 12px; background: rgba(255, 193, 94, .12); color: #FFE6B8; font-size: .9em; line-height: 1.45; }
+.aviso-prueba b { color: var(--sol); }
+.accion small.prueba { color: #744A00; font-weight: 600; }
 .chat { position: relative; width: 100%; max-width: 32rem; justify-self: center; overflow: hidden; border-radius: 28px; background: var(--azul-50); color: var(--tinta); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .7); }
 .chat__cab { display: flex; align-items: center; gap: .75rem; padding: 1rem 1.25rem; background: var(--marino-800); color: #fff; }
 .chat__cab small { display: block; font-size: .78em; opacity: .75; }

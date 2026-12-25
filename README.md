@@ -1,6 +1,6 @@
 # Droguerías Planet Medic’s · propuesta de diseño
 
-Propuesta de página web para Droguerías Planet Medic’s (Villa Olímpica, Pereira). Es una **propuesta**: lleva aviso visible y `noindex`. Dirección, horario y teléfono vienen de Google Maps y están por confirmar con el dueño; lo que falta aparece como **[Por confirmar]**.
+Propuesta de página web para Droguerías Planet Medic’s (Villa Olímpica, Pereira). Ver en línea: https://sagudelo01.github.io/propuesta-planet-medics/ Es una **propuesta**: lleva aviso visible y `noindex`. Dirección, horario y teléfono vienen de Google Maps y están por confirmar con el dueño; lo que falta aparece como **[Por confirmar]**.
 
 ## Archivos
 
@@ -9,15 +9,15 @@ Propuesta de página web para Droguerías Planet Medic’s (Villa Olímpica, Per
 - `js/app.js`: WhatsApp, horario en vivo, buscador, pedido y animaciones con GSAP (cargado desde cdnjs).
 - `img/logo.svg`: **logo provisional**. Reemplázalo por el logo original (cuadrado, fondo transparente) con el mismo nombre, o cambia la ruta en `index.html`.
 
-## Antes de publicar
+## Al pasar de propuesta a página definitiva
 
 En `js/app.js`:
 
 - `WHATSAPP`: número que recibe los mensajes (57 + celular, sin `+`). Ahora es el de Santiago; cámbialo por el de la droguería.
-- `PREFIJO`: marca los mensajes de la propuesta. Déjalo en `''` al publicar.
+- `PREFIJO`: marca los mensajes de la propuesta. Mientras tenga texto, el mensaje de la fórmula dice «[Prueba: no envíe fórmulas reales]» y la página lo aclara junto a los botones. Déjalo en `''` al publicar y ambos avisos desaparecen.
 - `HORARIO`: horario de lunes a sábado.
 
-En `index.html`, quita el aviso «Propuesta de diseño» y la etiqueta `noindex`, y reemplaza cada «[Por confirmar]».
+En `index.html`, quita el aviso «Propuesta de diseño» y la etiqueta `noindex`, reemplaza cada «[Por confirmar]» y ajusta las etiquetas `og:` y `vista-previa.jpg` (imagen de 1200×630 para WhatsApp).
 
 ## Funciones
 

@@ -8,12 +8,14 @@
   const WHATSAPP = '573015256172';
   // Marca los mensajes enviados desde la propuesta. Dejarlo en '' al publicar con el número de la droguería.
   const PREFIJO = '[Propuesta Planet Medic’s]\n';
+  // Mientras PREFIJO tenga texto, el mensaje de la fórmula advierte que es una prueba y la página lo aclara junto al botón.
+  const PRUEBA_FORMULA = PREFIJO ? '[Prueba: no envíe fórmulas reales]\n' : '';
   const NEGOCIO = 'Droguerías Planet Medic’s';
   const HORARIO = { abre: 8 * 60, cierra: 20 * 60 }; // lunes a sábado; domingo cerrado; festivos por confirmar
   const CLAVE_ULTIMO = 'planetmedics:ultimo-pedido';
   const MENSAJES = {
     general: `Hola, ${NEGOCIO}. Quiero hacer un pedido.`,
-    formula: 'Hola, quiero consultar la disponibilidad de los medicamentos de mi fórmula médica. Les envío la foto.',
+    formula: `${PRUEBA_FORMULA}Hola, quiero consultar la disponibilidad de los medicamentos de mi fórmula médica. Les envío la foto.`,
     inyectologia: 'Hola, quiero información sobre el servicio de inyectología.',
     domicilio: 'Hola, ¿hacen domicilios? ¿A qué zonas y con qué valor?',
     servicios: 'Hola, ¿qué servicios ofrecen en la droguería?',
@@ -33,6 +35,8 @@
     a.target = '_blank';
     a.rel = 'noopener';
   });
+  $$('[data-solo-propuesta]').forEach((el) => { el.hidden = !PREFIJO; });
+  $$('[data-sin-propuesta]').forEach((el) => { el.hidden = Boolean(PREFIJO); });
 
   const toast = $('#toast');
   let toastTimer;
